@@ -6,7 +6,6 @@ A placa busca sozinha o firmware novo na pasta `versions` do repositorio
 publico https://github.com/ClaudioSeda/GVWEB
 
 ### A regra principal: a versao esta DENTRO do binario
-- A versao vem de `FW_VERSION`, em `include/config.h`.
 - O numero do nome (`ota<N>.bin`) tem que ser igual ao `FW_VERSION` com que
   o arquivo foi compilado. Renomear um `.bin` nao muda a versao.
 - `ota0.bin`, se existir, e apenas referencia e nunca e baixado.
